@@ -1,0 +1,9 @@
+Banco de fotos da Prime, separado por unidade.
+
+indaiatuba/            fotos de Indaiatuba (elevador, pátio, Compass, Civic, caminhão, computador)
+elias-fausto/          fotos de Elias Fausto (vala, fachada, sala de espera, cantinho do café, Aircross)
+elias-fausto/tratadas/ as melhores de Elias com luz, cor e nitidez ajustadas e placas borradas
+marca/                 logos e mascote em PNG
+_indice.jpg            em cada pasta, todas as fotos numa folha só
+
+Fotos salvas sem a localização do celular. Muitas mostram placa de carro: borrar antes de usar.
